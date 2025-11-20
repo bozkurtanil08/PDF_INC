@@ -1,0 +1,318 @@
+2025-08-19 19:57:45 | INFO | 📝 6 prompt şablonu yüklendi
+2025-08-19 19:58:13 | INFO | 📝 6 prompt şablonu yüklendi
+2025-08-19 19:58:36 | INFO | 📝 6 prompt şablonu yüklendi
+2025-08-19 19:58:55 | INFO | 📝 6 prompt şablonu yüklendi
+2025-08-19 19:59:22 | INFO | 📝 6 prompt şablonu yüklendi
+2025-08-19 19:59:22 | DEBUG | Font kaydedildi: Times
+2025-08-19 19:59:22 | DEBUG | Font kaydedildi: Helvetica
+2025-08-19 19:59:22 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-19 19:59:22 | INFO | 📝 6 prompt şablonu yüklendi
+2025-08-19 19:59:22 | DEBUG | Font kaydedildi: Times
+2025-08-19 19:59:22 | DEBUG | Font kaydedildi: Helvetica
+2025-08-19 19:59:26 | ERROR | ❌ Health: Ollama bağlantı hatası: Client başlatılmamış
+2025-08-19 19:59:26 | WARNING | ⚠️ Ollama bağlantısı başarısız
+2025-08-19 20:33:04 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-19 20:33:04 | DEBUG | Font kaydedildi: Times
+2025-08-19 20:33:04 | DEBUG | Font kaydedildi: Helvetica
+2025-08-19 20:33:04 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-19 20:33:04 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-19 20:33:04 | DEBUG | Font kaydedildi: Times
+2025-08-19 20:33:04 | DEBUG | Font kaydedildi: Helvetica
+2025-08-19 20:33:05 | ERROR | ❌ Health: Ollama bağlantı hatası: Client başlatılmamış
+2025-08-19 20:33:05 | WARNING | ⚠️ Ollama bağlantısı başarısız
+2025-08-20 10:24:45 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 10:24:45 | DEBUG | Font kaydedildi: Times
+2025-08-20 10:24:45 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 10:24:45 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-20 10:24:45 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 10:25:11 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 10:25:11 | DEBUG | Font kaydedildi: Times
+2025-08-20 10:25:11 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 10:25:11 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-20 10:25:11 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 10:25:45 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 10:25:45 | DEBUG | Font kaydedildi: Times
+2025-08-20 10:25:45 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 10:25:45 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-20 10:25:45 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 10:25:45 | DEBUG | Font kaydedildi: Times
+2025-08-20 10:25:45 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 10:26:00 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 10:26:00 | DEBUG | Font kaydedildi: Times
+2025-08-20 10:26:00 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 10:26:00 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-20 10:26:00 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 10:26:00 | DEBUG | Font kaydedildi: Times
+2025-08-20 10:26:00 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 10:26:01 | ERROR | ❌ Health: Ollama bağlantı hatası: Client başlatılmamış
+2025-08-20 10:26:02 | WARNING | ⚠️ Ollama bağlantısı başarısız
+2025-08-20 10:26:23 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 10:26:23 | DEBUG | Font kaydedildi: Times
+2025-08-20 10:26:23 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 10:26:23 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-20 10:26:23 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 10:26:23 | DEBUG | Font kaydedildi: Times
+2025-08-20 10:26:23 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 10:26:25 | ERROR | ❌ Health: Ollama bağlantı hatası: Client başlatılmamış
+2025-08-20 10:26:25 | WARNING | ⚠️ Ollama bağlantısı başarısız
+2025-08-20 10:39:37 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 10:39:37 | DEBUG | Font kaydedildi: Times
+2025-08-20 10:39:37 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 10:39:37 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-20 10:39:37 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 10:39:37 | DEBUG | Font kaydedildi: Times
+2025-08-20 10:39:37 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 10:39:38 | ERROR | ❌ Health: Ollama bağlantı hatası: Client başlatılmamış
+2025-08-20 10:39:38 | WARNING | ⚠️ Ollama bağlantısı başarısız
+2025-08-20 10:48:13 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 10:48:13 | DEBUG | Font kaydedildi: Times
+2025-08-20 10:48:13 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 10:48:13 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-20 10:48:13 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 10:48:13 | DEBUG | Font kaydedildi: Times
+2025-08-20 10:48:13 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 10:48:14 | ERROR | ❌ Health: Ollama bağlantı hatası: Client başlatılmamış
+2025-08-20 10:48:14 | WARNING | ⚠️ Ollama bağlantısı başarısız
+2025-08-20 11:03:47 | INFO | 🚀 Otomatik Trend Analizi: Tüm kaynaklar analiz ediliyor...
+2025-08-20 11:03:48 | INFO | 📈 Google Trends: Güncel trendler alınıyor...
+2025-08-20 11:03:48 | ERROR | ❌ Google Trends hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 11:03:48 | INFO | ✅ google_trending: 0 trend alındı
+2025-08-20 11:03:48 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 11:03:48 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 11:03:48 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 11:03:48 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 11:03:48 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 11:03:48 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 11:03:48 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 11:03:48 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 11:03:48 | SUCCESS | ✅ Google Trends: 0 keyword analizi tamamlandı
+2025-08-20 11:03:48 | INFO | ✅ google_keywords: 0 trend alındı
+2025-08-20 11:03:48 | INFO | 📰 RSS/News: Feed'ler analiz ediliyor...
+2025-08-20 11:03:48 | INFO | 🔴 Reddit: Subreddit'ler analiz ediliyor...
+2025-08-20 11:03:48 | INFO | 📌 Pinterest: Trend'ler analiz ediliyor...
+2025-08-20 11:03:50 | WARNING | ⚠️ RSS feed hatası https://rss.cnn.com/rss/edition.rss: 
+2025-08-20 11:03:54 | WARNING | ⚠️ RSS feed hatası https://trends.google.com/trends/trendingsearches/daily/rss?geo=US: Client error '404 Not Found' for url 'https://trends.google.com/trends/trendingsearches/daily/rss?geo=US'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2025-08-20 11:03:54 | SUCCESS | ✅ RSS/News: 132 trend alındı
+2025-08-20 11:03:54 | INFO | ✅ rss: 132 trend alındı
+2025-08-20 11:04:08 | SUCCESS | ✅ Reddit: 918 trend alındı
+2025-08-20 11:04:08 | INFO | ✅ reddit: 918 trend alındı
+2025-08-20 11:04:15 | SUCCESS | ✅ Pinterest: 0 trend alındı
+2025-08-20 11:04:15 | INFO | ✅ pinterest: 0 trend alındı
+2025-08-20 11:04:15 | INFO | 🎯 En iyi kategoriler belirlendi: ['news', 'technology', 'DIY', 'entrepreneur', 'crafts']
+2025-08-20 11:04:15 | INFO | 🎯 Varsayılan ürün tipi seçildi: Dijital Ürün
+2025-08-20 11:04:15 | INFO | ✨ 4 otomatik prompt oluşturuldu
+2025-08-20 11:04:15 | SUCCESS | ✅ Dosya atomik olarak kaydedildi: /Users/anilbozkurt/Desktop/PDF INC/outputs/trends/trends_20250820_110415.json
+2025-08-20 11:04:15 | INFO | 💾 Trend sonuçları kaydedildi: trends_20250820_110415.json
+2025-08-20 11:04:15 | SUCCESS | 🏁 Trend Analizi tamamlandı: 50 trend, 27.5s
+2025-08-20 11:04:15 | ERROR | AsyncWorker hatası: 'TrendAnalysisResult' object has no attribute 'success'
+2025-08-20 14:28:58 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 14:28:58 | DEBUG | Font kaydedildi: Times
+2025-08-20 14:28:58 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 14:28:58 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-20 14:28:58 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 14:28:58 | DEBUG | Font kaydedildi: Times
+2025-08-20 14:28:58 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 14:28:59 | ERROR | ❌ Health: Ollama bağlantı hatası: Client başlatılmamış
+2025-08-20 14:28:59 | WARNING | ⚠️ Ollama bağlantısı başarısız
+2025-08-20 14:38:32 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 14:38:33 | DEBUG | Font kaydedildi: Times
+2025-08-20 14:38:33 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 14:38:33 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-20 14:38:33 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 14:38:33 | DEBUG | Font kaydedildi: Times
+2025-08-20 14:38:33 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 14:38:34 | ERROR | ❌ Health: Ollama bağlantı hatası: Client başlatılmamış
+2025-08-20 14:38:34 | WARNING | ⚠️ Ollama bağlantısı başarısız
+2025-08-20 14:58:52 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 14:58:52 | DEBUG | Font kaydedildi: Times
+2025-08-20 14:58:52 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 14:58:52 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-20 14:58:52 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 14:58:52 | DEBUG | Font kaydedildi: Times
+2025-08-20 14:58:52 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 14:58:53 | ERROR | ❌ Health: Ollama bağlantı hatası: Client başlatılmamış
+2025-08-20 14:58:53 | WARNING | ⚠️ Ollama bağlantısı başarısız
+2025-08-20 15:05:55 | INFO | 🚀 Otomatik Trend Analizi: Tüm kaynaklar analiz ediliyor...
+2025-08-20 15:05:56 | INFO | 📈 Google Trends: Güncel trendler alınıyor...
+2025-08-20 15:05:56 | ERROR | ❌ Google Trends hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:05:56 | INFO | ✅ google_trending: 0 trend alındı
+2025-08-20 15:05:56 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:05:56 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:05:56 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:05:56 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:05:56 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:05:56 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:05:56 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:05:56 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:05:56 | SUCCESS | ✅ Google Trends: 0 keyword analizi tamamlandı
+2025-08-20 15:05:56 | INFO | ✅ google_keywords: 0 trend alındı
+2025-08-20 15:05:56 | INFO | 📰 RSS/News: Feed'ler analiz ediliyor...
+2025-08-20 15:05:56 | INFO | 🔴 Reddit: Subreddit'ler analiz ediliyor...
+2025-08-20 15:05:56 | INFO | 📌 Pinterest: Trend'ler analiz ediliyor...
+2025-08-20 15:06:00 | WARNING | ⚠️ Wikipedia health tech hatası: ClientResponseError: 404, message='Not Found', url='https://en.wikipedia.org/api/rest_v1/page/summary/health_tech'
+2025-08-20 15:06:00 | SUCCESS | ✅ Wikipedia: 90 trend alındı
+2025-08-20 15:06:00 | INFO | ✅ wikipedia: 90 trend alındı
+2025-08-20 15:06:01 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/technology/hot.json?limit=25
+2025-08-20 15:06:01 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/business/hot.json?limit=25
+2025-08-20 15:06:01 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/entrepreneur/hot.json?limit=25
+2025-08-20 15:06:01 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/startups/hot.json?limit=25
+2025-08-20 15:06:01 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/design/hot.json?limit=25
+2025-08-20 15:06:01 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/art/hot.json?limit=25
+2025-08-20 15:06:01 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/crafts/hot.json?limit=25
+2025-08-20 15:06:01 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/DIY/hot.json?limit=25
+2025-08-20 15:06:01 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/productivity/hot.json?limit=25
+2025-08-20 15:06:01 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/investing/hot.json?limit=25
+2025-08-20 15:06:01 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/personalfinance/hot.json?limit=25
+2025-08-20 15:06:01 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/marketing/hot.json?limit=25
+2025-08-20 15:06:01 | SUCCESS | ✅ Reddit: 0 trend alındı
+2025-08-20 15:06:01 | INFO | ✅ reddit: 0 trend alındı
+2025-08-20 15:06:03 | WARNING | ⚠️ RSS feed hatası https://rss.cnn.com/rss/edition.rss: ClientConnectorError: Cannot connect to host rss.cnn.com:443 ssl:default [None]
+2025-08-20 15:06:03 | WARNING | ⚠️ RSS feed hatası https://trends.google.com/trends/trendingsearches/daily/rss?geo=US: ClientResponseError: 404, message='Not Found', url='https://trends.google.com/trends/trendingsearches/daily/rss?geo=US'
+2025-08-20 15:06:03 | WARNING | ⚠️ RSS feed hatası https://feeds.reuters.com/reuters/businessNews: ClientConnectorDNSError: Cannot connect to host feeds.reuters.com:443 ssl:default [nodename nor servname provided, or not known]
+2025-08-20 15:06:03 | WARNING | ⚠️ RSS feed hatası https://feeds.reuters.com/reuters/technologyNews: ClientConnectorDNSError: Cannot connect to host feeds.reuters.com:443 ssl:default [nodename nor servname provided, or not known]
+2025-08-20 15:06:03 | WARNING | ⚠️ RSS feed hatası https://feeds.feedburner.com/oreilly/radar: ClientResponseError: 404, message='Not Found', url='https://feeds.feedburner.com/oreilly/radar'
+2025-08-20 15:06:03 | SUCCESS | ✅ RSS/News: 340 trend alındı
+2025-08-20 15:06:03 | INFO | ✅ rss: 340 trend alındı
+2025-08-20 15:06:04 | SUCCESS | ✅ Pinterest: 0 trend alındı
+2025-08-20 15:06:04 | INFO | ✅ pinterest: 0 trend alındı
+2025-08-20 15:06:04 | INFO | 🎯 En iyi kategoriler belirlendi: ['news', 'Technology', 'Social Media', 'Finance', 'Business']
+2025-08-20 15:06:04 | INFO | 🎯 Varsayılan ürün tipi seçildi: Dijital Ürün
+2025-08-20 15:06:04 | INFO | ✨ 4 otomatik prompt oluşturuldu
+2025-08-20 15:06:05 | SUCCESS | ✅ Dosya atomik olarak kaydedildi: /Users/anilbozkurt/Desktop/PDF INC/outputs/trends/trends_20250820_150604.json
+2025-08-20 15:06:05 | INFO | 💾 Trend sonuçları kaydedildi: trends_20250820_150604.json
+2025-08-20 15:06:05 | SUCCESS | 🏁 Trend Analizi tamamlandı: 50 trend, 9.5s
+2025-08-20 15:06:05 | ERROR | AsyncWorker hatası: 'TrendAnalysisResult' object has no attribute 'success'
+2025-08-20 15:09:11 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 15:09:11 | DEBUG | Font kaydedildi: Times
+2025-08-20 15:09:11 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 15:09:11 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-20 15:09:11 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 15:09:11 | DEBUG | Font kaydedildi: Times
+2025-08-20 15:09:11 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 15:09:12 | WARNING | ⚠️ Ollama kontrolü başarısız: AsyncWorker.__init__() got an unexpected keyword argument 'callback'
+2025-08-20 15:09:14 | INFO | 🚀 Otomatik Trend Analizi: Tüm kaynaklar analiz ediliyor...
+2025-08-20 15:09:14 | INFO | 📈 Google Trends: Güncel trendler alınıyor...
+2025-08-20 15:09:14 | ERROR | ❌ Google Trends hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:09:14 | INFO | ✅ google_trending: 0 trend alındı
+2025-08-20 15:09:14 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:09:14 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:09:14 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:09:14 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:09:14 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:09:14 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:09:14 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:09:14 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:09:14 | SUCCESS | ✅ Google Trends: 0 keyword analizi tamamlandı
+2025-08-20 15:09:14 | INFO | ✅ google_keywords: 0 trend alındı
+2025-08-20 15:09:14 | INFO | 📰 RSS/News: Feed'ler analiz ediliyor...
+2025-08-20 15:09:14 | INFO | 🔴 Reddit: Subreddit'ler analiz ediliyor...
+2025-08-20 15:09:14 | INFO | 📌 Pinterest: Trend'ler analiz ediliyor...
+2025-08-20 15:09:18 | WARNING | ⚠️ Wikipedia health tech hatası: ClientResponseError: 404, message='Not Found', url='https://en.wikipedia.org/api/rest_v1/page/summary/health_tech'
+2025-08-20 15:09:18 | SUCCESS | ✅ Wikipedia: 90 trend alındı
+2025-08-20 15:09:18 | INFO | ✅ wikipedia: 90 trend alındı
+2025-08-20 15:09:18 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/technology/hot.json?limit=25
+2025-08-20 15:09:18 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/business/hot.json?limit=25
+2025-08-20 15:09:18 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/entrepreneur/hot.json?limit=25
+2025-08-20 15:09:18 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/startups/hot.json?limit=25
+2025-08-20 15:09:18 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/design/hot.json?limit=25
+2025-08-20 15:09:18 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/art/hot.json?limit=25
+2025-08-20 15:09:18 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/crafts/hot.json?limit=25
+2025-08-20 15:09:18 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/DIY/hot.json?limit=25
+2025-08-20 15:09:18 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/productivity/hot.json?limit=25
+2025-08-20 15:09:18 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/investing/hot.json?limit=25
+2025-08-20 15:09:18 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/personalfinance/hot.json?limit=25
+2025-08-20 15:09:18 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/marketing/hot.json?limit=25
+2025-08-20 15:09:18 | SUCCESS | ✅ Reddit: 0 trend alındı
+2025-08-20 15:09:18 | INFO | ✅ reddit: 0 trend alındı
+2025-08-20 15:09:21 | WARNING | ⚠️ RSS feed hatası https://rss.cnn.com/rss/edition.rss: ClientConnectorError: Cannot connect to host rss.cnn.com:443 ssl:default [None]
+2025-08-20 15:09:21 | WARNING | ⚠️ RSS feed hatası https://trends.google.com/trends/trendingsearches/daily/rss?geo=US: ClientResponseError: 404, message='Not Found', url='https://trends.google.com/trends/trendingsearches/daily/rss?geo=US'
+2025-08-20 15:09:21 | WARNING | ⚠️ RSS feed hatası https://feeds.reuters.com/reuters/businessNews: ClientConnectorDNSError: Cannot connect to host feeds.reuters.com:443 ssl:default [nodename nor servname provided, or not known]
+2025-08-20 15:09:21 | WARNING | ⚠️ RSS feed hatası https://feeds.reuters.com/reuters/technologyNews: ClientConnectorDNSError: Cannot connect to host feeds.reuters.com:443 ssl:default [nodename nor servname provided, or not known]
+2025-08-20 15:09:21 | WARNING | ⚠️ RSS feed hatası https://feeds.feedburner.com/oreilly/radar: ClientResponseError: 404, message='Not Found', url='https://feeds.feedburner.com/oreilly/radar'
+2025-08-20 15:09:21 | SUCCESS | ✅ RSS/News: 344 trend alındı
+2025-08-20 15:09:21 | INFO | ✅ rss: 344 trend alındı
+2025-08-20 15:09:23 | SUCCESS | ✅ Pinterest: 0 trend alındı
+2025-08-20 15:09:23 | INFO | ✅ pinterest: 0 trend alındı
+2025-08-20 15:09:23 | INFO | 🎯 En iyi kategoriler belirlendi: ['news', 'Technology', 'Social Media', 'Finance', 'Business']
+2025-08-20 15:09:23 | INFO | 🎯 Varsayılan ürün tipi seçildi: Dijital Ürün
+2025-08-20 15:09:23 | INFO | ✨ 4 otomatik prompt oluşturuldu
+2025-08-20 15:09:23 | SUCCESS | ✅ Dosya atomik olarak kaydedildi: /Users/anilbozkurt/Desktop/PDF INC/outputs/trends/trends_20250820_150923.json
+2025-08-20 15:09:23 | INFO | 💾 Trend sonuçları kaydedildi: trends_20250820_150923.json
+2025-08-20 15:09:23 | SUCCESS | 🏁 Trend Analizi tamamlandı: 50 trend, 9.6s
+2025-08-20 15:10:16 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 15:10:16 | DEBUG | Font kaydedildi: Times
+2025-08-20 15:10:16 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 15:10:16 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-20 15:10:16 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 15:10:16 | DEBUG | Font kaydedildi: Times
+2025-08-20 15:10:16 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 15:10:17 | ERROR | ❌ Health: Ollama bağlantı hatası: Client başlatılmamış
+2025-08-20 15:10:17 | WARNING | ⚠️ Ollama bağlantısı başarısız
+2025-08-20 15:10:18 | INFO | 🚀 Otomatik Trend Analizi: Tüm kaynaklar analiz ediliyor...
+2025-08-20 15:10:19 | INFO | 📈 Google Trends: Güncel trendler alınıyor...
+2025-08-20 15:10:19 | ERROR | ❌ Google Trends hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:10:19 | INFO | ✅ google_trending: 0 trend alındı
+2025-08-20 15:10:19 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:10:19 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:10:19 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:10:19 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:10:19 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:10:19 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:10:19 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:10:19 | WARNING | ⚠️ Google Trends batch hatası: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2025-08-20 15:10:19 | SUCCESS | ✅ Google Trends: 0 keyword analizi tamamlandı
+2025-08-20 15:10:19 | INFO | ✅ google_keywords: 0 trend alındı
+2025-08-20 15:10:19 | INFO | 📰 RSS/News: Feed'ler analiz ediliyor...
+2025-08-20 15:10:19 | INFO | 🔴 Reddit: Subreddit'ler analiz ediliyor...
+2025-08-20 15:10:19 | INFO | 📌 Pinterest: Trend'ler analiz ediliyor...
+2025-08-20 15:10:22 | WARNING | ⚠️ Wikipedia health tech hatası: ClientResponseError: 404, message='Not Found', url='https://en.wikipedia.org/api/rest_v1/page/summary/health_tech'
+2025-08-20 15:10:22 | SUCCESS | ✅ Wikipedia: 90 trend alındı
+2025-08-20 15:10:22 | INFO | ✅ wikipedia: 90 trend alındı
+2025-08-20 15:10:23 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/technology/hot.json?limit=25
+2025-08-20 15:10:23 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/business/hot.json?limit=25
+2025-08-20 15:10:23 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/entrepreneur/hot.json?limit=25
+2025-08-20 15:10:23 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/startups/hot.json?limit=25
+2025-08-20 15:10:23 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/design/hot.json?limit=25
+2025-08-20 15:10:23 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/art/hot.json?limit=25
+2025-08-20 15:10:23 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/crafts/hot.json?limit=25
+2025-08-20 15:10:23 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/DIY/hot.json?limit=25
+2025-08-20 15:10:23 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/productivity/hot.json?limit=25
+2025-08-20 15:10:23 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/investing/hot.json?limit=25
+2025-08-20 15:10:23 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/personalfinance/hot.json?limit=25
+2025-08-20 15:10:23 | WARNING | ⚠️ Beklenmeyen veri tipi text for https://www.reddit.com/r/marketing/hot.json?limit=25
+2025-08-20 15:10:23 | SUCCESS | ✅ Reddit: 0 trend alındı
+2025-08-20 15:10:23 | INFO | ✅ reddit: 0 trend alındı
+2025-08-20 15:10:25 | WARNING | ⚠️ RSS feed hatası https://rss.cnn.com/rss/edition.rss: ClientConnectorError: Cannot connect to host rss.cnn.com:443 ssl:default [None]
+2025-08-20 15:10:25 | WARNING | ⚠️ RSS feed hatası https://trends.google.com/trends/trendingsearches/daily/rss?geo=US: ClientResponseError: 404, message='Not Found', url='https://trends.google.com/trends/trendingsearches/daily/rss?geo=US'
+2025-08-20 15:10:25 | WARNING | ⚠️ RSS feed hatası https://feeds.reuters.com/reuters/businessNews: ClientConnectorDNSError: Cannot connect to host feeds.reuters.com:443 ssl:default [nodename nor servname provided, or not known]
+2025-08-20 15:10:25 | WARNING | ⚠️ RSS feed hatası https://feeds.reuters.com/reuters/technologyNews: ClientConnectorDNSError: Cannot connect to host feeds.reuters.com:443 ssl:default [nodename nor servname provided, or not known]
+2025-08-20 15:10:25 | WARNING | ⚠️ RSS feed hatası https://feeds.feedburner.com/oreilly/radar: ClientResponseError: 404, message='Not Found', url='https://feeds.feedburner.com/oreilly/radar'
+2025-08-20 15:10:25 | SUCCESS | ✅ RSS/News: 344 trend alındı
+2025-08-20 15:10:25 | INFO | ✅ rss: 344 trend alındı
+2025-08-20 15:10:27 | SUCCESS | ✅ Pinterest: 0 trend alındı
+2025-08-20 15:10:27 | INFO | ✅ pinterest: 0 trend alındı
+2025-08-20 15:10:27 | INFO | 🎯 En iyi kategoriler belirlendi: ['news', 'Technology', 'Social Media', 'Finance', 'Business']
+2025-08-20 15:10:27 | INFO | 🎯 Varsayılan ürün tipi seçildi: Dijital Ürün
+2025-08-20 15:10:27 | INFO | ✨ 4 otomatik prompt oluşturuldu
+2025-08-20 15:10:27 | SUCCESS | ✅ Dosya atomik olarak kaydedildi: /Users/anilbozkurt/Desktop/PDF INC/outputs/trends/trends_20250820_151027.json
+2025-08-20 15:10:27 | INFO | 💾 Trend sonuçları kaydedildi: trends_20250820_151027.json
+2025-08-20 15:10:27 | SUCCESS | 🏁 Trend Analizi tamamlandı: 50 trend, 8.9s
+2025-08-20 16:36:57 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 16:36:57 | DEBUG | Font kaydedildi: Times
+2025-08-20 16:36:57 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 16:36:57 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-20 16:36:57 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 16:36:57 | DEBUG | Font kaydedildi: Times
+2025-08-20 16:36:57 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 16:36:58 | ERROR | ❌ Health: Ollama bağlantı hatası: Client başlatılmamış
+2025-08-20 16:36:58 | WARNING | ⚠️ Ollama bağlantısı başarısız
+2025-08-20 18:12:46 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 18:12:46 | DEBUG | Font kaydedildi: Times
+2025-08-20 18:12:46 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 18:12:46 | INFO | 🔁 Pipeline Manager başlatıldı
+2025-08-20 18:12:46 | INFO | 📝 70 prompt şablonu yüklendi
+2025-08-20 18:12:46 | DEBUG | Font kaydedildi: Times
+2025-08-20 18:12:46 | DEBUG | Font kaydedildi: Helvetica
+2025-08-20 18:12:47 | ERROR | ❌ Health: Ollama bağlantı hatası: Client başlatılmamış
+2025-08-20 18:12:47 | WARNING | ⚠️ Ollama bağlantısı başarısız

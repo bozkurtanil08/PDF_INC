@@ -1,0 +1,93 @@
+# Dijital Ürün Fabrikası - Kapsamlı Sistem Gereksinimleri
+
+# GUI Framework
+PyQt5==5.15.10
+
+# Trend Analizi ve Web Scraping
+pytrends==4.9.2
+feedparser==6.0.10
+newspaper3k==0.2.8
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
+selenium==4.15.2
+
+# PDF ve Görsel İşleme
+reportlab==4.0.7
+Pillow==10.1.0
+opencv-python==4.8.1.78
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Veri İşleme ve Analiz
+pandas==2.1.4
+numpy==1.24.4
+scipy==1.11.4
+scikit-learn==1.3.2
+
+# AI ve LLM Entegrasyonu
+openai==1.3.7
+anthropicai==0.3.11
+transformers==4.36.2
+torch==2.1.1
+
+# ComfyUI API İstemcisi
+websockets==12.0
+aiohttp==3.9.1
+asyncio-mqtt==0.13.0
+
+# Veritabanı ve Depolama
+sqlite3  # Python ile birlikte gelir
+redis==5.0.1
+
+# Dosya İşleme ve Format Desteği
+openpyxl==3.1.2
+csv  # Python ile birlikte gelir
+json  # Python ile birlikte gelir
+yaml==6.0.1
+toml==0.10.2
+
+# Görsel ve Medya İşleme
+cairosvg==2.7.1
+wand==0.6.13
+PyPDF2==3.0.1
+
+# Web Crawler ve Scraping
+scrapy==2.11.0
+requests-html==0.10.0
+playwright==1.40.0
+
+# Yardımcı Kütüphaneler
+python-dateutil==2.8.2
+chardet==5.2.0
+urllib3==2.1.0
+certifi==2023.11.17
+tqdm==4.66.1
+colorama==0.4.6
+click==8.1.7
+rich==13.7.0
+
+# Puzzle ve Oyun Algoritmaları
+sudoku==1.1.1
+crossword==1.0.1
+
+# Matematik ve İstatistik
+sympy==1.12
+statsmodels==0.14.0
+
+# Ağ ve API
+flask==3.0.0
+fastapi==0.104.1
+uvicorn==0.24.0
+
+# Güvenlik ve Şifreleme
+cryptography==41.0.7
+hashlib  # Python ile birlikte gelir
+
+# Performans ve Optimizasyon
+numba==0.58.1
+cython==3.0.6
+
+# Logging ve Monitoring
+loguru==0.7.2
+psutil==5.9.6
